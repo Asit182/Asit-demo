@@ -1,2 +1,2 @@
 # Asit-demo
-delta course learning
+delta course learning.
